@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klasemen MLBB - Bracket Mode</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🏆 KLASEMEN TURNAMEN MLBB 🏆</h2>
+    
+    <div class="legend">
+        <div class="legend-item"><span class="dot" style="background: rgba(37, 99, 235, 0.8)"></span> Upper Bracket (1-4)</div>
+        <div class="legend-item"><span class="dot" style="background: rgba(251, 191, 36, 0.8)"></span> Lower Bracket (5-8)</div>
+        <div class="legend-item"><span class="dot" style="background: rgba(239, 68, 68, 0.8)"></span> Eliminated (9-10)</div>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Tim</th>
+                    <th>Match</th>
+                    <th>Win</th>
+                    <th>Lose</th>
+                    <th>Total Skor</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+
+    <div class="admin-box">
+        <h4 style="margin-top:0; color: #94a3b8;">🛠 Update Skor (Admin Only)</h4>
+        <div class="input-group">
+            <select id="teamSelect"><option value="">-- Pilih Tim --</option></select>
+            <input type="number" id="winAdd" placeholder="+ Win">
+            <input type="number" id="loseAdd" placeholder="+ Lose">
+            <button class="btn-update" onclick="checkAuth()">Update</button>
+        </div>
+        <button class="btn-reset" onclick="resetData()">RESET SEMUA DATA</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

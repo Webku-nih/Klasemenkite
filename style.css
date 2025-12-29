@@ -1,0 +1,76 @@
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    background-color: #0f172a; 
+    color: white; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 20px; 
+}
+
+.container { width: 100%; max-width: 900px; }
+
+h2 { 
+    color: #fbbf24; 
+    text-transform: uppercase; 
+    text-align: center; 
+    margin-bottom: 25px; 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); 
+}
+
+.table-container { 
+    background: #1e293b; 
+    border-radius: 12px; 
+    overflow: hidden; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5); 
+    border: 1px solid #334155;
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    text-align: center; 
+}
+
+th { 
+    background-color: #2563eb; 
+    color: white; 
+    padding: 15px; 
+    font-size: 14px; 
+    border-bottom: 2px solid #334155; 
+}
+
+td { 
+    padding: 12px; 
+    border-bottom: 1px solid #334155; 
+    font-size: 15px; 
+}
+
+/* --- STYLING BRACKET --- */
+.upper-bracket { background-color: rgba(37, 99, 235, 0.4) !important; }
+.lower-bracket { background-color: rgba(251, 191, 36, 0.3) !important; }
+.eliminated { background-color: rgba(239, 68, 68, 0.3) !important; }
+
+tbody tr:hover { background-color: rgba(255, 255, 255, 0.1) !important; }
+.pts { color: #fbbf24; font-weight: bold; }
+
+/* Panel Admin */
+.admin-box { 
+    margin-top: 40px; 
+    padding: 20px; 
+    background: #1a2232; 
+    border-radius: 10px; 
+    border: 1px dashed #475569; 
+    width: 100%; 
+    box-sizing: border-box; 
+}
+
+.input-group { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+input, select, button { padding: 10px; border-radius: 5px; border: 1px solid #334155; background: #0f172a; color: white; }
+.btn-update { background: #22c55e; border: none; font-weight: bold; cursor: pointer; }
+.btn-reset { background: #ef4444; border: none; font-weight: bold; cursor: pointer; margin-top: 10px; width: 100%; }
+
+/* Legend Box */
+.legend { margin-bottom: 15px; display: flex; gap: 15px; font-size: 12px; }
+.legend-item { display: flex; align-items: center; gap: 5px; }
+.dot { width: 12px; height: 12px; border-radius: 3px; }
